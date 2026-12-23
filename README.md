@@ -53,6 +53,8 @@ Each ad format is one self-contained class in [`app/src/main/java/io/cloudx/demo
 
 Each class logs through the demo's `DemoLog`; swap in your own logging when you copy it. Everything under `ui/` is this app's screens and only wires buttons to those classes.
 
+`DemoApplication.kt` keeps one Interstitial, Rewarded and App Open object for the life of the app, as those classes ask, and each loads its next ad on the same object after it is hidden or fails to show.
+
 ## Build and run
 
 ```sh
